@@ -1,0 +1,127 @@
+.auth-panel,
+.auth-panel * {
+  box-sizing: border-box;
+}
+
+.auth-panel {
+  width: min(480px, calc(100% - 32px));
+  margin: 32px auto;
+  padding: clamp(22px, 5vw, 34px);
+  border: 1px solid #d8dbd2;
+  border-radius: 14px;
+  background: #edf1eb;
+  color: #203d33;
+  box-shadow: 0 12px 32px rgb(32 61 51 / 8%);
+}
+
+.auth-panel .eyebrow {
+  margin: 0 0 10px;
+}
+
+.auth-panel h2 {
+  margin: 0;
+  color: #203d33;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 7vw, 36px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.auth-description {
+  margin: 10px 0 0;
+  color: #59655e;
+  line-height: 1.5;
+}
+
+.auth-mode-switch {
+  display: flex;
+  gap: 10px;
+  margin: 22px 0 20px;
+}
+
+.auth-mode-switch button {
+  width: auto;
+  min-width: 108px;
+  margin: 0;
+  padding: 10px 16px;
+}
+
+.auth-mode-switch .add-to-cart {
+  width: auto;
+}
+
+.auth-form .admin-product-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.auth-form .admin-product-fields label {
+  display: grid;
+  gap: 7px;
+  color: #43564c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.auth-form .admin-product-fields input {
+  width: 100%;
+  min-width: 0;
+  min-height: 46px;
+  margin: 0;
+  padding: 11px 13px;
+  border: 1px solid #cbd3c9;
+  border-radius: 7px;
+  background: #fff;
+  color: #20312b;
+  font: inherit;
+  font-weight: 400;
+}
+
+.auth-form .admin-product-fields input:focus {
+  border-color: #24483c;
+  outline: 3px solid rgb(36 72 60 / 14%);
+}
+
+.auth-form .admin-product-fields input:-webkit-autofill {
+  -webkit-text-fill-color: #20312b;
+  box-shadow: 0 0 0 1000px #fff inset;
+}
+
+.auth-panel .message.error {
+  margin: 16px 0 0;
+  padding: 10px 12px;
+  border-radius: 7px;
+  background: #fae8e4;
+  color: #a23d32;
+  line-height: 1.4;
+}
+
+.auth-actions {
+  margin-top: 20px;
+}
+
+.auth-actions .add-to-cart {
+  width: 100%;
+  min-height: 46px;
+  margin: 0;
+  font: inherit;
+  font-weight: 700;
+}
+
+.auth-panel button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+@media (max-width: 480px) {
+  .auth-panel {
+    width: calc(100% - 24px);
+    margin: 20px auto;
+    padding: 20px 18px;
+  }
+
+  .auth-mode-switch button {
+    flex: 1;
+  }
+}
