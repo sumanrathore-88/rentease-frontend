@@ -1,7 +1,8 @@
 import { useState } from "react";
 import "./AuthPanel.css";
+import { API_BASE_URL } from "./apiConfig";
 
-const API_BASE_URL = "http://localhost:5000/api/auth";
+
 
 export default function AuthPanel({ onAuthSuccess }) {
   const [mode, setMode] = useState("login");
@@ -39,7 +40,7 @@ export default function AuthPanel({ onAuthSuccess }) {
     setSubmitting(true);
     try {
       const response = await fetch(
-        `${API_BASE_URL}/${isRegistering ? "register" : "login"}`,
+        `${API_BASE_URL}/api/auth/${isRegistering ? "register" : "login"}`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
